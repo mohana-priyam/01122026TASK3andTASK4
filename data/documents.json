@@ -1,0 +1,42 @@
+[
+    {
+        "source": "attendance_policy.txt",
+        "text": "Employees must report to work on time and record their attendance daily. Employees should inform their manager when they are unable to attend work. Attendance records are maintained by the HR department."
+    },
+    {
+        "source": "leave_policy.txt",
+        "text": "Employees are eligible for annual leave according to company policy. Sick leave requires notification to the reporting manager. Leave applications must be submitted through the HR portal and approved by the manager."
+    },
+    {
+        "source": "salary_policy.txt",
+        "text": "Employee salaries are paid on the last working day of every month. Basic salary is determined by the employee's compensation agreement. Salary deductions may include provident fund and applicable tax. Payslips are available through the employee portal."
+    },
+    {
+        "source": "work_from_home_policy.txt",
+        "text": "Employees may request work from home with prior manager approval. Remote employees must remain available during normal working hours from 9:00 AM to 6:00 PM. Employees must attend scheduled online meetings and protect confidential company information."
+    },
+    {
+        "source": "performance_policy.txt",
+        "text": "Employee performance is reviewed annually. Managers evaluate employees based on productivity, quality of work, teamwork, attendance and achievement of assigned goals. Employees receive feedback during performance review meetings."
+    },
+    {
+        "source": "training_policy.txt",
+        "text": "New employees attend an onboarding program during their first week. Technical training is provided according to job responsibilities. Employees can request additional training through their reporting manager."
+    },
+    {
+        "source": "employee_directory.txt",
+        "text": "Arun works in the IT department as a Developer. Priya works in the HR department as an HR Executive. Karthik works in the Finance department as an Accountant. Divya works in the IT department as a Tester. Rahul works in the Sales department as a Sales Executive."
+    },
+    {
+        "source": "employee_directory.txt",
+        "text": "Meena works in the HR department as an HR Manager. Vijay works in the IT department. Employees can contact HR for employee directory corrections and department-related queries."
+    },
+    {
+        "source": "benefits_policy.txt",
+        "text": "Eligible full-time employees can enroll in the company health insurance plan. Employees should contact HR for policy coverage, dependent enrollment and claim assistance. Benefit details are provided during employee onboarding."
+    },
+    {
+        "source": "resignation_policy.txt",
+        "text": "Employees who wish to resign must submit a formal resignation letter to their reporting manager. The notice period is determined by the employment agreement. Employees must complete knowledge transfer and return company assets before their last working day."
+    }
+]

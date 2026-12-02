@@ -1,0 +1,30 @@
+{"question_id": "Q01", "question": "How should employees record attendance?", "ground_truth": "Employees must record their attendance daily.", "expected_source": "attendance_policy.txt"}
+{"question_id": "Q02", "question": "Who maintains attendance records?", "ground_truth": "The HR department maintains attendance records.", "expected_source": "attendance_policy.txt"}
+{"question_id": "Q03", "question": "What should employees do if they cannot attend work?", "ground_truth": "They should inform their manager.", "expected_source": "attendance_policy.txt"}
+{"question_id": "Q04", "question": "What time should employees report to work?", "ground_truth": "Employees must report to work on time.", "expected_source": "attendance_policy.txt"}
+{"question_id": "Q05", "question": "Is daily attendance recording required?", "ground_truth": "Yes, employees must record attendance daily.", "expected_source": "attendance_policy.txt"}
+{"question_id": "Q06", "question": "How do employees apply for leave?", "ground_truth": "Leave applications must be submitted through the HR portal.", "expected_source": "leave_policy.txt"}
+{"question_id": "Q07", "question": "Who approves leave applications?", "ground_truth": "The manager approves leave applications.", "expected_source": "leave_policy.txt"}
+{"question_id": "Q08", "question": "What is required for sick leave?", "ground_truth": "Employees must notify their reporting manager.", "expected_source": "leave_policy.txt"}
+{"question_id": "Q09", "question": "Are employees eligible for annual leave?", "ground_truth": "Yes, according to company policy.", "expected_source": "leave_policy.txt"}
+{"question_id": "Q10", "question": "Where should leave applications be submitted?", "ground_truth": "Through the HR portal.", "expected_source": "leave_policy.txt"}
+{"question_id": "Q11", "question": "When are employee salaries paid?", "ground_truth": "On the last working day of every month.", "expected_source": "salary_policy.txt"}
+{"question_id": "Q12", "question": "Where can employees access their payslips?", "ground_truth": "Through the employee portal.", "expected_source": "salary_policy.txt"}
+{"question_id": "Q13", "question": "What deductions may apply to salary?", "ground_truth": "Provident fund and applicable tax.", "expected_source": "salary_policy.txt"}
+{"question_id": "Q14", "question": "Can employees request work from home?", "ground_truth": "Yes, with prior manager approval.", "expected_source": "work_from_home_policy.txt"}
+{"question_id": "Q15", "question": "What are remote working hours?", "ground_truth": "9:00 AM to 6:00 PM.", "expected_source": "work_from_home_policy.txt"}
+{"question_id": "Q16", "question": "What must remote employees attend?", "ground_truth": "Scheduled online meetings.", "expected_source": "work_from_home_policy.txt"}
+{"question_id": "Q17", "question": "How often is employee performance reviewed?", "ground_truth": "Annually.", "expected_source": "performance_policy.txt"}
+{"question_id": "Q18", "question": "Who evaluates employee performance?", "ground_truth": "Managers evaluate employee performance.", "expected_source": "performance_policy.txt"}
+{"question_id": "Q19", "question": "What factors are considered in performance reviews?", "ground_truth": "Productivity, quality, teamwork, attendance and assigned goals.", "expected_source": "performance_policy.txt"}
+{"question_id": "Q20", "question": "When do new employees attend onboarding?", "ground_truth": "During their first week.", "expected_source": "training_policy.txt"}
+{"question_id": "Q21", "question": "How can employees request additional training?", "ground_truth": "Through their reporting manager.", "expected_source": "training_policy.txt"}
+{"question_id": "Q22", "question": "Which department does Arun work in?", "ground_truth": "IT.", "expected_source": "employee_directory.txt"}
+{"question_id": "Q23", "question": "What is Priya's designation?", "ground_truth": "HR Executive.", "expected_source": "employee_directory.txt"}
+{"question_id": "Q24", "question": "Which department does Karthik work in?", "ground_truth": "Finance.", "expected_source": "employee_directory.txt"}
+{"question_id": "Q25", "question": "What is Divya's designation?", "ground_truth": "Tester.", "expected_source": "employee_directory.txt"}
+{"question_id": "Q26", "question": "Which department does Meena work in?", "ground_truth": "HR.", "expected_source": "employee_directory.txt"}
+{"question_id": "Q27", "question": "Who can enroll in company health insurance?", "ground_truth": "Eligible full-time employees.", "expected_source": "benefits_policy.txt"}
+{"question_id": "Q28", "question": "Who should employees contact for benefit claims?", "ground_truth": "HR.", "expected_source": "benefits_policy.txt"}
+{"question_id": "Q29", "question": "How should employees submit resignation?", "ground_truth": "Submit a formal resignation letter to their reporting manager.", "expected_source": "resignation_policy.txt"}
+{"question_id": "Q30", "question": "What must employees return before their last working day?", "ground_truth": "Company assets.", "expected_source": "resignation_policy.txt"}

@@ -1,0 +1,4 @@
+date,variant,variant_name,questions_tested,faithfulness,answer_relevancy,context_precision,context_recall,average_response_time_seconds,total_response_time_seconds,estimated_api_cost_per_1000_questions_inr
+2026-12-02,A,Small Chunk + Vector Only,30,1.0,0.7365,0.22,0.9633,0.005659,0.169758,0.0
+2026-12-02,B,Large Chunk + Hybrid Search,30,1.0,0.7365,0.2133,0.955,0.004545,0.136349,0.0
+2026-12-02,C,Large Chunk + Hybrid + Reranker,30,1.0,0.7365,0.2133,0.955,0.004825,0.14476,0.0

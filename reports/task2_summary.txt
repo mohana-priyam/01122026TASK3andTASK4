@@ -1,0 +1,8 @@
+TASK 2 FAILURE ANALYSIS SUMMARY
+=============================================
+Questions analysed: 8
+Retrieval failures: 0
+Generation/answer selection failures: 8
+Before average: 0.5769
+After average: 0.6681
+Improvement: +0.0911
